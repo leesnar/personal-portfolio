@@ -5,6 +5,7 @@ import { asset } from "../lib/asset";
 export type StatItem = { value: string; label: string };
 export type StepItem = { n: string; title: string; body?: string; variant?: "soft" | "solid" };
 export type LinkItem = { label: string; href: string };
+type Credential = { title: string; issuer: string; date: string; dateTime: string; href?: string };
 export type Teaser = { title: string; blurb: string; ph: string; src?: string; alt?: string };
 
 export type ProjectItem = {
@@ -32,7 +33,7 @@ export const NAV_LINKS = [
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
   { id: "intro", label: "About" },
-  { id: "contact", label: "Contact" },
+  { id: "contact", label: "Get in Touch" },
 ];
 
 export const CONTACT = {
@@ -46,8 +47,8 @@ export const cvDownloadUrl = asset("cv/lesnar-tambun-cv.pdf");
 
 export const HERO = {
   name: "Lesnar Tambun",
-  role: "Data Analytics · Business Intelligence · Data Science",
-  quote: "I analyze data, build dashboards, and test how reliably models explain their predictions.",
+  role: "AI Engineer · Data Analytics · Machine Learning",
+  quote: "Building Intelligent Applications Through AI, Data, and Software Engineering",
 };
 
 export const INTRO =
@@ -86,25 +87,28 @@ export const CAREER: CareerItem[] = [
 
 export const CAPABILITIES = [
   {
+    title: "AI Engineering",
+    body: "Build AI-powered applications with LLMs and citation-grounded retrieval-augmented generation (RAG), develop production APIs with FastAPI, and integrate model-backed web features, demonstrated by GroundedRAG and Pilahin.",
+    links: [{ label: "GroundedRAG", href: "#work-groundedrag" }, { label: "Pilahin", href: "#work-pilahin" }],
+  },
+  {
+    title: "Machine Learning",
+    body: "Develop and evaluate classification models, apply transfer learning for computer vision, and assess explanation stability with SHAP and LIME.",
+    links: [{ label: "XAI Validation Framework", href: "#work-xai" }, { label: "Food Image Classifier", href: "#work-food-image" }, { label: "Pilahin", href: "#work-pilahin" }],
+  },
+  {
     title: "Data Analytics",
-    body: "Data cleaning, exploratory analysis, and working knowledge of SQL.",
-    links: [{ label: "Air Quality Analysis", href: "#work-air-quality" }, { label: "ETL Data Pipeline", href: "#support-etl-data-pipeline" }],
-  },
-  {
-    title: "Business Intelligence",
-    body: "Metric definitions, priority scoring, and dashboard design in Looker Studio.",
-    links: [{ label: "Network risk dashboard", href: "#work-vinix7" }],
-  },
-  {
-    title: "Data Science",
-    body: "Classification, model evaluation, and explanation stability with SHAP and LIME.",
-    links: [{ label: "XAI Validation Framework", href: "#work-xai" }],
+    body: "Prepare data, perform exploratory and statistical analysis, build ETL workflows, and develop dashboards. Experience includes SQL foundations, Looker Studio business intelligence, VINIX7, Air Quality Analysis, and the ETL Data Pipeline.",
+    links: [{ label: "VINIX7", href: "#work-vinix7" }, { label: "Air Quality Analysis", href: "#work-air-quality" }, { label: "ETL Data Pipeline", href: "#support-etl-data-pipeline" }],
   },
 ];
 
-export const CREDENTIALS = [
-  { title: "Google Data Analytics", date: "September 8, 2026", isoDate: "2026-09-08", href: "https://coursera.org/verify/professional-cert/2AOZ6T9AINLX" },
-  { title: "Google Advanced Data Analytics", date: "September 9, 2026", isoDate: "2026-09-09", href: "https://coursera.org/verify/professional-cert/68LYI7MFG8MB" },
+export const CREDENTIALS: Credential[] = [
+  { title: "IBM RAG and Agentic AI", issuer: "IBM", date: "September 2026", dateTime: "2026-09", href: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/SD4CW5DPVORN" },
+  { title: "Google Advanced Data Analytics", issuer: "Google", date: "September 2026", dateTime: "2026-09", href: "https://coursera.org/verify/professional-cert/68LYI7MFG8MB" },
+  { title: "Google Data Analytics", issuer: "Google", date: "September 2026", dateTime: "2026-09", href: "https://coursera.org/verify/professional-cert/2AOZ6T9AINLX" },
+  { title: "Google Analytics Certification", issuer: "Google", date: "August 2026", dateTime: "2026-08" },
+  { title: "Microsoft Office Desktop Application", issuer: "Trust Training Partners", date: "December 2025", dateTime: "2025-12" },
 ];
 
 export const TEASERS: Teaser[] = [
