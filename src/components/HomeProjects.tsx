@@ -1,6 +1,7 @@
 import { Container } from "./Container";
 import { archivedProjects, featuredProjects, supportingProjects } from "../data/portfolio";
 import type { FeaturedProject, ProjectLink } from "../data/portfolio";
+import { studyRoutes } from "../data/studyRoutes";
 import { asset } from "../lib/asset";
 
 function Tools({ tools }: { tools: string[] }) {
@@ -18,10 +19,11 @@ function Sources({ links, title }: { links: ProjectLink[]; title: string }) {
 }
 
 function FeaturedCard({ project }: { project: FeaturedProject }) {
-  const detail = asset("projects/" + project.slug + "/");
+  const hasStudy = studyRoutes.some(route => route.slug === project.slug);
+  const detail = hasStudy ? asset("projects/" + project.slug + "/") : null;
   return (
-    <article className="feature-card" id={project.cardId} aria-labelledby={project.slug + "-title"}>
-      {project.figure && <a className={"feature-image " + project.cardId} href={detail} aria-label={"Study figure for " + project.title}>
+    <article className={"feature-card" + (project.slug === "groundedrag" ? " feature-card--lead" : "")} id={project.cardId} aria-labelledby={project.slug + "-title"}>
+      {project.figure && detail && <a className={"feature-image " + project.cardId} href={detail} aria-label={"Study figure for " + project.title}>
         <img src={asset("assets/" + project.figure.file)} width={project.figure.width} height={project.figure.height} alt={project.figure.alt} loading="lazy" decoding="async" />
       </a>}
       <div className={"feature-evidence" + (project.figure ? "" : " feature-text-preview")}>
@@ -33,13 +35,13 @@ function FeaturedCard({ project }: { project: FeaturedProject }) {
       </div>
       <div className="feature-body">
         <p className="discipline-list">{project.disciplines.join(" · ")}</p>
-        <h3 id={project.slug + "-title"}><a href={detail}>{project.title}</a></h3>
+        <h3 id={project.slug + "-title"}>{detail ? <a href={detail}>{project.title}</a> : project.title}</h3>
         <p className="project-role">{project.role}</p>
         <p className="project-summary">{project.problem}</p>
         <p className="project-contribution">{project.contribution}</p>
         <Tools tools={project.tools} />
         <div className="project-links">
-          <a href={detail} aria-label={"Read case study for " + project.title}>Read case study</a>
+          {detail && <a href={detail} aria-label={"Read case study for " + project.title}>Read case study</a>}
           <Sources links={project.links.filter(link => link.href !== project.evidenceSource.href)} title={project.title} />
         </div>
       </div>

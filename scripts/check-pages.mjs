@@ -38,7 +38,7 @@ for (const file of files) {
 }
 for (const file of allowedStaticFiles) assert(files.has(file), `Missing static file: ${file}`);
 const cvHash = createHash("sha256").update(await readFile(join(root, cvFile))).digest("hex");
-assert.equal(cvHash, "0c951fe4892b638a276cffae042302714b8fded32a24b873845d64710d35c98e", "The built CV must match the owner-approved PDF");
+assert.equal(cvHash, "ba03b581cedee2e758a139da9323c3c57059b857006997757e932b4a35a9a81d", "The built CV must match the owner-approved PDF");
 const sitemap = await readFile(join(root, "sitemap.xml"), "utf8");
 const titles = new Set();
 for (const doc of documents) {

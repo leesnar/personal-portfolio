@@ -64,7 +64,7 @@ export function PageHeader({ study = false }: { study?: boolean }) {
 export function PageFooter() {
   return <footer id="contact" tabIndex={-1} className="site-footer">
     <div className="container footer-inner">
-      <div><h2>Get in touch</h2><p>Data Analytics · Business Intelligence · Data Science</p></div>
+      <div><h2>Get in touch</h2><p>AI Engineer · Data Analytics · Machine Learning</p></div>
       <div className="footer-links">
         <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
         <a href={CONTACT.linkedin.href}>LinkedIn</a><a href={CONTACT.github.href}>GitHub</a>

@@ -78,9 +78,12 @@ function Credentials() {
         <div className="section-heading"><h2 id="credentials-title">Credentials</h2></div>
         <ul className="credentials-list">
           {CREDENTIALS.map(item => (
-            <li key={item.href}>
-              <div><h3>{item.title}</h3><time dateTime={item.isoDate}>{item.date}</time></div>
-              <a href={item.href} aria-label={"Verify " + item.title + " credential"}>Verify credential</a>
+            <li key={item.title}>
+              <div className="credential-copy">
+                <h3>{item.title}</h3>
+                <p>{item.issuer} · <time dateTime={item.dateTime}>{item.date}</time></p>
+              </div>
+              {item.href && <a href={item.href} aria-label={"Verify " + item.title + " credential"}>Verify credential</a>}
             </li>
           ))}
         </ul>
