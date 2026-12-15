@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf9f6">
+<meta name="description" content="Lesnar Tambun, AI engineer and data analyst in Indonesia. Explore projects in generative AI, explainable machine learning, computer vision and data analytics.">
+<title>Lesnar Tambun — AI Engineer &amp; Data Analyst</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" as="font" crossorigin href="assets/Inter_700Bold.ttf" type="font/ttf">
+<link rel="preload" as="image" href="assets/lesnar.webp">
+<link rel="stylesheet" href="style.css">
+<script src="projects.js" defer></script>
+<script src="data-view.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+ <defs>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M2.4 12h19.2M12 2.4C6.3 8 6.3 16 12 21.6 17.7 16 17.7 8 12 2.4Z"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="15.6" x="2" y="4.2" rx="3"/><path d="m3 6.5 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect width="7.2" height="7.2" x="2.5" y="2.5" rx="1.6"/><rect width="7.2" height="7.2" x="14.3" y="2.5" rx="1.6"/><rect width="7.2" height="7.2" x="2.5" y="14.3" rx="1.6"/><rect width="7.2" height="7.2" x="14.3" y="14.3" rx="1.6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2.8V15M7.3 10.7l4.7 4.7 4.7-4.7M3.3 15.5v3a2.4 2.4 0 0 0 2.4 2.4h12.6a2.4 2.4 0 0 0 2.4-2.4v-3"/></symbol>
+  <symbol id="i-geo" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M3.2 1.4h17.6c1 0 1.8.8 1.8 1.8v17.6c0 1-.8 1.8-1.8 1.8H3.2c-1 0-1.8-.8-1.8-1.8V3.2c0-1 .8-1.8 1.8-1.8ZM4.5 9.4v10h3.1v-10Zm1.55-4.9a1.8 1.8 0 1 0 .01 3.6 1.8 1.8 0 0 0 0-3.6ZM9.6 19.4h3.1v-5c0-1.3.26-2.7 1.96-2.7s1.74 1.54 1.74 2.8v4.9h3.1v-5.53c0-2.73-.58-4.79-3.74-4.79-1.48 0-2.51.82-3 1.61h-.04V9.4H9.6Z" fill-rule="evenodd"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .9C5.8.9.8 5.9.8 12.1a11.2 11.2 0 0 0 7.66 10.63c.56.1.76-.25.76-.55v-2.1c-3.12.68-3.78-1.32-3.78-1.32-.51-1.29-1.25-1.64-1.25-1.64-1.02-.69.08-.68.08-.68 1.13.08 1.72 1.15 1.72 1.15 1 1.71 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.49-.28-5.1-1.24-5.1-5.53 0-1.22.43-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.8 10.8 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.24-5.12 5.52.4.35.76 1.03.76 2.08v3.09c0 .3.2.65.77.55A11.2 11.2 0 0 0 23.2 12.1C23.2 5.9 18.2.9 12 .9Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke-width="2.2"/><circle cx="12" cy="12" r="4.5" stroke-width="2.1"/><circle cx="17.8" cy="6.4" r="1.25" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4.5" y="4.5" width="15" height="15" rx="3.5"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M8 2v2m4-2v2m4-2v2M8 20v2m4-2v2m4-2v2M2 8h2m-2 4h2m-2 4h2M20 8h2m-2 4h2m-2 4h2"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20v-6m7 6V9m7 11V3" stroke-width="3.8"/></symbol>
+  <symbol id="i-star" viewBox="0 0 32 32"><path stroke-width="3.8" stroke-linecap="butt" d="M16 0v32M0 16h32M8 2.14l16 27.72M2.14 8l27.72 16M2.14 24 29.86 8M8 29.86 24 2.14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 4.8V4a1.5 1.5 0 0 0-1.5-1.5h-9a2 2 0 0 0-2 2v9A1.5 1.5 0 0 0 4 15h1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+ </defs>
+</svg>
+<a class="skip" href="#main" data-id="Langsung ke isi">Skip to content</a>
+<header class="topbar">
+ <div class="wrap bar">
+  <a class="logo" href="#home" aria-label="Lesnar Tambun"><img src="favicon.svg" width="56" height="36" alt="LT."></a>
+  <nav id="nav" aria-label="Menu">
+   <a href="#home" aria-current="location" data-id="Beranda">Home</a>
+   <a href="#projects" data-id="Proyek">Projects</a>
+   <a href="#experience" data-id="Pengalaman">Experience</a>
+   <a href="#about" data-id="Tentang saya">About</a>
+  </nav>
+  <div class="nav-actions">
+   <div class="locale">
+    <button id="language" aria-label="Language" aria-expanded="false" aria-controls="languages"><svg class="icon"><use href="#i-globe"/></svg><span>EN</span><svg class="icon chevron"><use href="#i-chevron"/></svg></button>
+    <div id="languages" hidden>
+     <button lang="en" data-lang="en" aria-pressed="true">English<svg class="icon"><use href="#i-check"/></svg></button>
+     <button lang="id" data-lang="id" aria-pressed="false">Bahasa Indonesia<svg class="icon"><use href="#i-check"/></svg></button>
+    </div>
+   </div>
+   <a class="btn dark talk" href="#contact"><svg class="icon"><use href="#i-mail"/></svg><span data-id="Hubungi saya">Let’s talk</span></a>
+   <button class="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<main id="main">
+ <section id="home" class="hero wrap" aria-labelledby="name">
+  <div class="intro">
+   <p class="hello"><svg class="icon spin" aria-hidden="true"><use href="#i-star"/></svg><span data-id="Halo, saya">Hello, I’m</span></p>
+   <h1 id="name">Lesnar Tambun<span>.</span></h1>
+   <p class="role">AI Engineer <span>/</span> Data Analyst</p>
+   <p class="summary" data-id="Saya membangun aplikasi AI yang mencantumkan sumber jawaban serta dasbor yang membantu tim menentukan apa yang perlu ditelusuri.">I build AI tools that cite their sources and dashboards that help teams decide what to investigate next.</p>
+   <div class="buttons">
+    <a class="btn dark" href="#projects" id="browse"><svg class="icon"><use href="#i-grid"/></svg><span data-id="Lihat proyek">View projects</span></a>
+    <a class="btn outline cv" href="cv/lesnar-tambun-cv.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg><span data-id="Lihat CV">View CV</span></a>
+   </div>
+   <div class="social">
+    <a href="https://github.com/leesnar" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+    <a href="https://www.linkedin.com/in/lesnar-tambun" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+    <a href="https://instagram.com/lee.snar" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-ig"/></svg></a>
+    <span class="rule"></span>
+    <span class="location"><svg class="icon"><use href="#i-geo"/></svg>Indonesia</span>
+   </div>
+  </div>
+  <div class="portrait">
+   <svg class="illustration" viewBox="0 0 600 528" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lesnar Tambun">
+    <defs>
+     <clipPath id="subject"><path fill-rule="evenodd" clip-rule="evenodd" d="M56 678 Q29 637 42 597L56 549 68 494 74 470 91 416 101 396 111 387 Q135 341 163 343L188 332 218 326 234 321 257 307 285 293Q291 251 267 232Q253 244 239 229Q225 202 227 185L230 181 Q214 112 241 78Q259 54 301 39Q322 30 352 39Q379 43 400 73Q428 95 430 150L430 155 Q448 149 436 201 Q431 214 413 214 Q399 247 401 294 L456 298 519 307 541 316 572 341 593 357 621 384 644 405 665 419 675 430 Q718 469 717 486 Q710 552 663 631 L645 678 Z M563 486L572 515 611 525 635 537Q625 594 608 624Q586 636 581 673L570 675 576 611 563 548Z M150 594L138 657 146 676 150 677 156 620Z"/></clipPath>
+     <clipPath id="photoWindow"><path d="M86 271a216 216 0 1 0 432 0V0H86Z"/></clipPath>
+     <clipPath id="round"><circle cx="302" cy="271" r="216"/></clipPath>
+     <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.16" fill="#191916" opacity=".35"/></pattern>
+     <pattern id="halftone" width="3.4" height="3.4" patternTransform="rotate(27)" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".82" fill="#141412" opacity=".35"/></pattern>
+     <filter id="noise" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" seed="19" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+     <path id="sparkle" d="M0-26C3-6 6-3 22 0 6 3 3 6 0 26-3 6-6 3-22 0-6-3-3-6 0-26Z"/>
+     <path id="foreOrbit" d="M8 289A294 100 0 0 0 596 289" transform="rotate(-21 302 289)" fill="none"/>
+    </defs>
+    <g fill="url(#dots)">
+     <path d="M396 43H553V178H396Z"/>
+     <path d="M52 323H195V465H52Z"/>
+    </g>
+    <g class="stars" fill="#161616"><use href="#sparkle" transform="translate(131 89) scale(1.08)"/><use href="#sparkle" transform="translate(163 68) scale(.48)"/><use href="#sparkle" transform="translate(478 458) scale(.83)"/></g>
+    <g stroke="#191919" stroke-width="1.45"><path d="M531 85h18m-9-9v18M66 271h16m-8-8v16M189 487h12m-6-6v12"/></g>
+    <ellipse cx="302" cy="289" rx="294" ry="100" transform="rotate(-21 302 289)" fill="none" stroke="#191919" stroke-width="1.5"/>
+    <circle cx="302" cy="271" r="216" fill="#ff591e"/>
+    <g clip-path="url(#photoWindow)">
+     <g transform="translate(38 -4) scale(.793)">
+      <g clip-path="url(#subject)">
+       <image href="assets/lesnar.webp" width="750" height="680" style="filter:grayscale(1) contrast(1.22) brightness(1.05)"/>
+       <rect width="750" height="680" fill="url(#halftone)"/>
+      </g>
+     </g>
+     <g clip-path="url(#round)"><rect x="86" y="55" width="432" height="432" filter="url(#noise)" opacity=".29" style="mix-blend-mode:overlay"/></g>
+    </g>
+    <use href="#foreOrbit" stroke-width="1.5" stroke="#171717"/>
+    <g clip-path="url(#round)"><use href="#foreOrbit" stroke="#fff" stroke-width="1.65"/></g>
+    <circle cx="51" cy="412.7" r="7.6" fill="#161616"/>
+    <circle cx="573.8" cy="165" r="8" fill="#ff591e"/>
+   </svg>
+   <a href="#projects" class="floating ai" data-topic="ai"><svg class="icon"><use href="#i-cpu"/></svg>AI / ML</a>
+   <a href="#projects" class="floating data" data-topic="data"><svg class="icon"><use href="#i-chart"/></svg>Data Analytics</a>
+  </div>
+ </section>
+ <section id="projects" class="section wrap" aria-labelledby="project-title">
+  <div class="section-head">
+   <h2 id="project-title"><span data-id="Proyek pilihan">Selected projects</span><b>.</b></h2>
+   <div class="filters" role="group" aria-label="Filter">
+    <button data-filter="all" aria-pressed="true" data-id="Semua">All</button>
+    <button data-filter="ai" aria-pressed="false">AI / ML</button>
+    <button data-filter="data" aria-pressed="false">Data Analytics</button>
+   </div>
+  </div>
+  <div id="project-grid"></div>
+  <div id="result-status" class="sr" role="status"></div>
+  <button id="more" class="btn outline"></button>
+ </section>
+ <section id="experience" class="section">
+  <div class="wrap columns">
+   <div class="section-aside">
+    <h2><span data-id="Pengalaman &amp; pendidikan">Experience &amp; education</span><b>.</b></h2>
+    <a class="btn outline cv" href="cv/lesnar-tambun-cv.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg><span data-id="Lihat CV">View CV</span></a>
+   </div>
+   <div id="history"></div>
+  </div>
+ </section>
+ <section id="about" class="section wrap columns" aria-labelledby="about-title">
+  <div>
+   <h2 id="about-title"><span data-id="Tentang saya">About me</span><b>.</b></h2>
+   <p class="lead" data-id="Saya Lesnar, lulusan Teknologi Informasi dari Universitas Brawijaya. Saya suka menelusuri alasan di balik hasil sebuah model.">I’m Lesnar, an Information Technology graduate from Universitas Brawijaya. I like finding out why a model gives the answer it does.</p>
+   <p data-id="Saat mengerjakan skripsi, saya sedikit mengubah data masukan untuk melihat apakah penjelasan model ikut berubah. Saat membuat dasbor, saya menanyakan hal serupa. Bisakah orang yang membacanya menelusuri angka ini hingga ke sumbernya?">For my thesis, I changed model inputs slightly to see whether the explanations would change too. When I build a dashboard, I ask a related question. Can the person reading it trace a number back to its source?</p>
+   <div class="skills">
+    <h3>AI &amp; Machine Learning</h3>
+    <p>Python, FastAPI, LangChain, Chroma, TensorFlow, scikit-learn, SHAP, LIME</p>
+    <h3>Data Analytics</h3>
+    <p>SQL, Pandas, PostgreSQL, Looker Studio, Streamlit, Seaborn</p>
+   </div>
+  </div>
+  <div class="cert-section">
+   <h3 data-id="Sertifikasi">Certifications</h3>
+   <ul id="credentials"></ul>
+  </div>
+ </section>
+</main>
+<footer id="contact">
+ <div class="wrap">
+  <div class="contact-heading"><svg class="icon spin"><use href="#i-star"/></svg><h2 data-id="Mari berdiskusi.">Let’s talk.</h2></div>
+  <p data-id="Ingin membahas proyek, riset, atau peluang kerja? Kirim email kepada saya.">Have a project, research question or role in mind? Send me an email.</p>
+  <div class="mail-line"><a href="mailto:lesnartambun1808@gmail.com">lesnartambun1808@gmail.com</a><button class="copy" aria-label="Copy email"><svg class="icon"><use href="#i-copy"/></svg></button><span role="status"></span></div>
+  <div class="footer-bar"><span>© 2026 Lesnar Tambun</span><div><a target="_blank" rel="noopener" href="https://github.com/leesnar">GitHub</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/lesnar-tambun">LinkedIn</a><a target="_blank" rel="noopener" href="https://instagram.com/lee.snar">Instagram</a></div><a href="#home" data-id="Kembali ke atas">Back to top</a></div>
+ </div>
+</footer>
+<dialog id="project" aria-labelledby="case-title">
+ <div class="modal-shell">
+  <div class="case-bar"><div class="micro" id="case-kicker"></div><div id="case-action"></div><button type="button" class="close" autofocus aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button></div>
+  <article id="case"></article>
+ </div>
+</dialog>
+</body>
+</html>
