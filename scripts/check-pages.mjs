@@ -16,6 +16,8 @@ for(const route of routes){
  assert(html.includes(`rel="canonical" href="${base}${route}"`));
  assert(sitemap.includes(`<loc>${base}${route}</loc>`));
  assert.match(html,/<h1[ >]/);
+ assert.equal(html.match(/id="theme-toggle"/g)?.length,1,route);
+ assert(html.includes('theme.css"') && html.includes('theme.js"'),route);
  for(const [,ref] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
   const url=new URL(ref,base+route);
   if(url.origin!==new URL(base).origin)continue;

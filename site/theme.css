@@ -1,0 +1,100 @@
+/* Palette shared by the portfolio and the three studies. */
+:root{color-scheme:light;--sheet:#fffefa;--shade:#ebeae4;--rim:#cecdc7}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#151617;--ink:#f6f4ef;--muted:#c0bfb9;
+ --orange:#ff7039;--accent:#ff915e;--line:#373839;--shade:#292b2d;
+ --sheet:#212224;--rim:#555659
+}
+.logo svg{width:100%;height:auto}
+#theme-toggle{
+ width:42px;height:42px;border-radius:50%;border:1px solid var(--rim);flex:none;
+ display:grid;place-items:center;transition:background-color .2s,border-color .2s
+}
+#theme-toggle svg{transition:transform .4s cubic-bezier(.19,1,.35,1)}
+#theme-toggle:hover{background:var(--shade);border-color:var(--ink)}
+#theme-toggle:hover svg{transform:rotate(-16deg)}
+#theme-toggle:active svg{transform:scale(.8)}
+.sun,[data-theme=dark] .moon{display:none}
+[data-theme=dark] .sun{display:block}
+@keyframes rise{from{transform:scale(.46) rotate(-95deg)}65%{transform:scale(1.14) rotate(8deg)}to{transform:scale(1) rotate(0)}}
+#theme-toggle.is-new g{transform-origin:center;animation:rise .42s cubic-bezier(.23,.7,.4,1)}
+.nav-actions{gap:clamp(16px,1.5vw,25px)}
+@media(min-width:921px) and (max-width:1250px){
+ #nav{left:40%;gap:clamp(17px,2vw,26px)}
+ .nav-actions{gap:14px}
+}
+@media(min-width:921px) and (max-width:1020px){#nav{left:36%;gap:18px}}
+@media(min-width:1251px) and (max-width:1400px){#nav{left:44%}}
+@media(max-width:760px){
+ #theme-toggle{width:39px;height:39px}
+ #theme-toggle svg{width:22px}
+ .nav-actions{gap:12px}
+}
+@media(max-width:450px){
+ .nav-actions{gap:9px}
+ #language .icon:first-child{display:none}
+ .left-head{gap:8px}
+ .summary-link{padding-left:9px;max-width:106px}
+ .btn.talk{padding-inline:12px}
+ .talk:not(#share) .icon{display:none}
+}
+@media(max-width:365px){
+ .bar .logo{width:36px}
+ .nav-actions{gap:6px}
+ .bar .talk:not(#share){font-size:.82rem;padding-inline:10px}
+ .summary-link{font-size:.82rem}
+ #language{gap:2px}
+}
+[data-theme=dark] ::selection{background:#79361c;color:white}
+[data-theme=dark] .topbar{background:rgb(21 22 23 / .94)}
+[data-theme=dark] :is(.location,.project .micro,#history .micro,.technologies .micro,.dek,.chapters p,.pair-result p){color:var(--muted)}
+[data-theme=dark] nav a:not([aria-current]){color:#c9c8c4}
+[data-theme=dark] .rule{background:var(--rim)}
+[data-theme=dark] :is(.btn.dark,.filters button[aria-pressed=true],.switches button[aria-pressed=true],#chart button[aria-pressed=true],.notification){color:var(--paper)}
+[data-theme=dark] :is(.outline,.filters button:not([aria-pressed=true]),.switches button:not([aria-pressed=true]),#chart button:not([aria-pressed=true])){
+ border-color:var(--rim);color:var(--ink)
+}
+[data-theme=dark] :is(.outline,.filters button:not([aria-pressed=true]),.switches button:not([aria-pressed=true]),#chart button:not([aria-pressed=true])):hover{border-color:var(--ink);background:var(--shade)}
+[data-theme=dark] :is(#languages,.skip:focus,.close,.viewer-toolbar button,#chart button:not([aria-pressed=true])){background:var(--sheet)}
+[data-theme=dark] :is(.tags span,.project-image){background:var(--shade)}
+[data-theme=dark] :is(.close:hover,.viewer-toolbar button:hover,.figures button:hover .thumbnail span){background:var(--orange);color:var(--paper)}
+[data-theme=dark] :is(.thumbnail span,.plot .icon,.open-indicator){color:#191917}
+[data-theme=dark] .project:is(:hover,:focus-within) .open-indicator{color:white}
+[data-theme=dark] :is(.social a:hover,.text-btn:hover,#case-kicker){color:var(--accent)}
+[data-theme=dark] :is(a,button,summary,input):focus-visible{outline-color:var(--accent)}
+[data-theme=dark] .illustration :is(.stars,#dots circle,circle[fill="#161616"]){fill:var(--ink)}
+[data-theme=dark] .illustration :is([stroke="#191919"],[stroke="#171717"]){stroke:#dedcd6}
+[data-theme=dark] .illustration circle[fill="#ff591e"]{fill:#fa5f25}
+[data-theme=dark] .portrait:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse closest-side,#ff571f28,transparent)}
+[data-theme=dark] .floating{background:#232426;color:var(--ink);border-color:#e8e6df;box-shadow:0 .17em 0 #e8e6df}
+[data-theme=dark] .floating:is(:hover,:focus-visible){background:var(--ink);color:var(--paper);box-shadow:0 .21em 0 var(--orange)}
+[data-theme=dark] :is(#experience,#chart:not(:empty),.viz){background:#1e1f20}
+[data-theme=dark] #history article:before{box-shadow:0 0 0 5px #1e1f20}
+[data-theme=dark] :is(#history article,.method,.summary-link,.calculation,.pair-result){border-color:var(--rim)}
+[data-theme=dark] :is(.rail,.track,.dot-row i:not(.on)){background:#404144}
+[data-theme=dark] :is(.track,.rail) div{background:#d9d8d3}
+[data-theme=dark] :is(.bar-label:first-of-type+.track,.big-stat+.measure+.rail,.measure:first-child+.rail) div{background:var(--orange)}
+[data-theme=dark] .dot-row:nth-of-type(2) .on{background:var(--ink)}
+[data-theme=dark] .feature-sets span:not(.same){background:#393a3d;color:#d8d7d3}
+[data-theme=dark] #common{accent-color:var(--orange)}
+[data-theme=dark] .matrix :is(button,.self){--ink:#181918;color:var(--ink)}
+[data-theme=dark] footer{background:#0d0e0f;color:var(--ink);border-top:1px solid var(--line)}
+
+/* Keep layout and readable content perfectly registered through theme changes. */
+:root.swapping *{transition:none!important}
+:root.swapping::view-transition-group(root){animation:none}
+:root.swapping::view-transition-image-pair(root){isolation:isolate}
+:root.swapping::view-transition-old(root),:root.swapping::view-transition-new(root){
+ animation:none;mix-blend-mode:normal;opacity:1
+}
+:root.swapping::view-transition-new(root){
+ animation:eclipse-reveal .76s cubic-bezier(.65,.05,.18,1) both
+}
+@keyframes eclipse-reveal{
+ from{clip-path:circle(0 at var(--cx) var(--cy))}
+ to{clip-path:circle(var(--edge) at var(--cx) var(--cy))}
+}
+:root.soft-change :is(body,.topbar,.btn,.floating,nav a,.filters button,.switches button,#experience,footer,.viz,.tags span,p,.micro,.location,#theme-toggle){
+ transition:color .36s,background-color .36s,border-color .36s,box-shadow .36s
+}
+@media(prefers-reduced-motion:reduce){#theme-toggle.is-new g{animation:none}}

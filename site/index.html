@@ -13,6 +13,8 @@
 <script src="projects.js" defer></script>
 <script src="data-view.js" defer></script>
 <script src="main.js" defer></script>
+<link rel="stylesheet" href="theme.css">
+<script src="theme.js"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -40,7 +42,7 @@
 <a class="skip" href="#main" data-id="Langsung ke isi">Skip to content</a>
 <header class="topbar">
  <div class="wrap bar">
-  <a class="logo" href="#home" aria-label="Lesnar Tambun"><img src="favicon.svg" width="56" height="36" alt="LT."></a>
+  <a class="logo" href="#home" aria-label="Lesnar Tambun"><svg width="56" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 36"><path d="M2 3h8v22.8h12V33H2ZM14 3h29v7.2H32.6V33h-8V10.2H14Z" fill="currentColor"/><circle cx="45" cy="28.7" r="4.7" fill="#ff5a1f"/></svg></a>
   <nav id="nav" aria-label="Menu">
    <a href="#home" aria-current="location" data-id="Beranda">Home</a>
    <a href="#projects" data-id="Proyek">Projects</a>
@@ -48,7 +50,13 @@
    <a href="#about" data-id="Tentang saya">About</a>
   </nav>
   <div class="nav-actions">
-   <div class="locale">
+   <button type="button" id="theme-toggle" aria-label="Switch to dark mode">
+     <svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+      <g class="moon"><path d="M23.8 16.8A10.2 10.2 0 0 1 11.3 4.2 10.2 10.2 0 1 0 23.8 16.8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" fill="none"/><path fill="var(--orange)" d="M19.5 2.6q.45 4.9 4.9 5.4-4.45.45-4.9 5.4Q19 8.45 14.6 8q4.4-.5 4.9-5.4Z"/></g>
+      <g class="sun" fill="var(--orange)" stroke="var(--orange)" stroke-linecap="round" stroke-width="2"><circle cx="14" cy="14" r="5"/><path d="M14 2v3m0 18v3M2 14h3m18 0h3M5.5 5.5l2.1 2.1m12.8 12.8 2.1 2.1m0-17-2.1 2.1M7.6 20.4l-2.1 2.1"/></g>
+     </svg>
+    </button>
+    <div class="locale">
     <button id="language" aria-label="Language" aria-expanded="false" aria-controls="languages"><svg class="icon"><use href="#i-globe"/></svg><span>EN</span><svg class="icon chevron"><use href="#i-chevron"/></svg></button>
     <div id="languages" hidden>
      <button lang="en" data-lang="en" aria-pressed="true">English<svg class="icon"><use href="#i-check"/></svg></button>
