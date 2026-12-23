@@ -12,7 +12,7 @@ const num=(n,d=0)=>n.toLocaleString(tr('en-US','id-ID'),{minimumFractionDigits:d
 const icon=id=>`<svg aria-hidden="true" class="icon"><use href="#i-${id}"/></svg>`;
 const box=$('#lightbox');
 const overview=root.href+'#project/'+project.id;
-const state={priority:0,comparison:1,overlap:4,pair:[0,4],season:0,figure:0};
+const state={pricing:0,priority:0,comparison:1,overlap:4,pair:[0,4],season:0,figure:0};
 let study,zoomed=false,toast;
 function heading(id,label){
  const question=label.endsWith("?");
@@ -37,6 +37,7 @@ function paint(){
  const contents=toc.map(x=>`<a class="toc-link" href="#${x.slug}">${x.label}</a>`).join('');
  const tocLabel=tr('In this study','Isi studi');
  const related=studies.filter(p=>p!==project);
+ const techTitle=project.id==='depreciation'?tr('Methods','Metode'):tr('Tools','Perangkat');
  $('#content').innerHTML=`
   <section id="top" class="study-hero">
    <div>
@@ -55,7 +56,7 @@ function paint(){
     <div class="side-inner">
      <div class="toc-heading">${icon('list')}${tocLabel}</div>
      <div role="navigation" aria-label="${tocLabel}" class="toc">${contents}</div>
-     <div class="technologies"><div class="micro">${tr('Tools','Perangkat')}</div><div class="tags">${project.tools.map(tool=>`<span>${tool}</span>`).join('')}</div></div>
+     <div class="technologies"><div class="micro">${techTitle}</div><div class="tags">${project.tools.map(tool=>`<span>${t(tool)}</span>`).join('')}</div></div>
     </div>
    </aside>
    <details class="mobile-toc"><summary>${icon('list')}<span>${tocLabel}</span>${icon('chevron')}</summary><div>${contents}</div></details>
@@ -79,7 +80,7 @@ function paint(){
      <section id="sources">${heading('sources',tr('Sources','Sumber'))}
       ${study.credit?`<p>${study.credit}</p>`:''}
       <div class="resources">${study.links.map(([label,url],i)=>`<a class="btn ${i?'outline':'dark'}" href="${url}" target="_blank" rel="noopener">${url.startsWith('https://github.com/')?icon('github'):icon(i===0&&project.id!=='xai'?'chart':'book')}${label}</a>`).join('')}</div>
-      <div class="mobile-tech"><strong>${tr('Tools used','Perangkat')}</strong> · ${project.tools.join(', ')}</div>
+      <div class="mobile-tech"><strong>${techTitle}</strong> · ${project.tools.map(t).join(', ')}</div>
      </section>
    </div>
   </div>`;
@@ -110,6 +111,23 @@ function draw(key){
     ${graphRows(vals.map((n,i)=>[['TCP','UDP','ICMP'][i],n,num(n)]),sum)}
    </div>
    <p class="caption">${tr('Counts by protocol within the selected band. P1 is the highest priority.','Jumlah koneksi per protokol dalam tingkat yang dipilih. P1 adalah prioritas tertinggi.')}</p>`;
+ }else if(key==='pricing'){
+  const fields=[
+   [tr('Vehicle age','Usia mobil'),-.23,tr('Older cars tended to have lower asking prices. This association was stronger than the one for mileage.','Mobil yang lebih tua cenderung ditawarkan dengan harga lebih rendah. Hubungan ini lebih kuat dibandingkan dengan jarak tempuh.')],
+   [tr('Mileage','Jarak tempuh'),-.08,tr('There was little linear association between mileage and asking price. The odometer alone gave a limited basis for comparing listings.','Hubungan linear antara jarak tempuh dan harga penawaran sangat lemah. Angka odometer saja kurang memadai untuk membandingkan iklan.')],
+   [tr('Feature count','Jumlah fitur'),.46,tr('Cars with more features listed tended to have higher asking prices. This was the strongest of the three associations.','Mobil dengan lebih banyak fitur yang tercantum di iklan cenderung ditawarkan dengan harga lebih tinggi. Hubungan ini paling kuat di antara ketiganya.')]
+  ];
+  const [label,r,description]=fields[state.pricing];
+  const signed=(r<0?'−':'+')+num(Math.abs(r),2);
+  w.innerHTML=`<h3>${tr('Correlation with asking price','Korelasi dengan harga penawaran')}</h3>
+   ${switches(key,fields.map(x=>x[0]),state.pricing,tr('Compare a listing attribute','Pilih karakteristik mobil'))}
+   <div aria-live="polite" aria-atomic="true">
+    <div class="big-stat">${signed}<small>${label}</small></div>
+    <div class="correlation-axis rail" aria-hidden="true"><i style="left:${50+50*Math.min(r,0)}%;width:${50*Math.abs(r)}%"></i></div>
+    <div class="axis-labels" aria-hidden="true"><span>−1</span><span>0</span><span>+1</span></div>
+    <p class="caption">${description}</p>
+   </div>
+   <p class="caption">${tr('The farther the value is from zero, the stronger the linear relationship. A negative sign means the two measures tend to move in opposite directions.','Semakin jauh nilainya dari nol, semakin kuat hubungan linearnya. Tanda negatif berarti kedua variabel cenderung bergerak berlawanan arah.')}</p>`;
  }else if(key==='comparison'){
   const metrics=[
    [[86.89,85.25],100,tr('Random Forest classified 53 of 61 cases correctly. XGBoost classified 52 correctly.','Random Forest mengklasifikasikan 53 dari 61 kasus dengan benar. XGBoost mengenali 52 kasus dengan benar.')],

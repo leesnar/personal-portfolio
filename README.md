@@ -1,8 +1,8 @@
 # Lesnar Tambun · AI Engineer & Data Analyst
 
-[Portfolio](https://leesnar.github.io/personal-portfolio/) · [VINIX7](https://leesnar.github.io/personal-portfolio/projects/network-intrusion-risk-scoring/) · [XAI](https://leesnar.github.io/personal-portfolio/projects/xai-validation-framework/) · [Beijing air quality](https://leesnar.github.io/personal-portfolio/projects/air-quality-analysis/)
+[Portfolio](https://leesnar.github.io/personal-portfolio/) · [Network analytics](https://leesnar.github.io/personal-portfolio/projects/network-intrusion-risk-scoring/) · [Used-car depreciation](https://leesnar.github.io/personal-portfolio/projects/used-car-depreciation/) · [XAI](https://leesnar.github.io/personal-portfolio/projects/xai-validation-framework/) · [Beijing air quality](https://leesnar.github.io/personal-portfolio/projects/air-quality-analysis/)
 
-A static, bilingual portfolio with ten projects and three interactive studies. The GitHub Pages build preserves the existing project URLs and the two original case-study bookmarks.
+A static, bilingual portfolio with eleven projects and four interactive studies. The GitHub Pages build preserves the existing project URLs and the two original case-study bookmarks.
 
 ## Development
 
@@ -11,7 +11,7 @@ Use Node.js 20 or later. Run `npm ci` and `npm run build`. Serve `dist/` from an
 - Edit the homepage in `site/index.html`, `site/main.js`, and `site/style.css`.
 - Edit bilingual projects, experience and credentials in `site/projects.js`.
 - Edit the study template and interactive charts in `site/study.html`, `site/study.js`, and `site/study.css`. The study narratives and figure captions are in `site/study-content.js`.
-- Local illustrations, fonts and license files are in `site/assets/`. The eight original dashboard and research figures are in `site/figures/`. The air-quality figures reflect the saved notebook analysis.
+- Local illustrations, fonts and license files are in `site/assets/`. The eleven original dashboard and research figures are in `site/figures/`. The air-quality figures reflect the saved notebook analysis.
 - The published CV is in `site/cv/`. Update the SHA-256 in `scripts/check-pages.mjs` when replacing the approved PDF.
 
 ## Deployment

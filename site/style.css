@@ -122,6 +122,7 @@ h2 b{font-weight:inherit}
 .columns h3,#case h3{font-size:1.42rem;line-height:1.28;letter-spacing:-.042em;margin-bottom:5px}
 .org{font-weight:700;letter-spacing:-.02em}
 #history p{margin:12px 0}
+.experience-links{display:flex;flex-wrap:wrap;gap:12px 22px}
 .text-btn{font-weight:700;letter-spacing:-.025em;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:5px;text-decoration-thickness:2px}
 .text-btn:hover{color:#b63704}
 #about .lead{margin:24px 0 14px;font-size:1.26rem;color:var(--ink);letter-spacing:-.035em;line-height:1.48}

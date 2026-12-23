@@ -45,7 +45,7 @@ function renderGrid(){
    </article>`).join('');
  $$('.filters button').forEach(button=>button.setAttribute('aria-pressed',button.dataset.filter===filter));
  $('#more').hidden=filter!=='all';
- $('#more').innerHTML=expanded?tr('Show fewer','Tampilkan lebih sedikit'):icon('plus')+tr('View all 10 projects','Lihat 10 proyek');
+ $('#more').innerHTML=expanded?tr('Show fewer','Tampilkan lebih sedikit'):icon('plus')+tr(`View all ${projects.length} projects`,`Lihat semua ${projects.length} proyek`);
  $('#result-status').textContent=visible.length+tr(' projects shown',' proyek ditampilkan');
 }
 function renderProfile(){
@@ -53,7 +53,8 @@ function renderProfile(){
   <div class="micro">${t(item.date)}</div><h3>${t(item.title)}</h3>
   <div class="org">${t(item.place)}</div>
   <p>${t(item.text)}</p>
-  <button class="text-btn" data-case="${item.project}" aria-haspopup="dialog">${t(item.cta)}</button>
+  <div class="experience-links">${(item.actions||[[item.project,item.cta]]).map(([id,cta])=>
+   `<button class="text-btn" data-case="${id}" aria-haspopup="dialog">${t(cta)}</button>`).join('')}</div>
  </article>`).join('');
  $('#credentials').innerHTML=credentials.map(([name,org,date,url])=>`<li>
   <div><strong>${name}</strong><span>${org} · ${t(date)}</span></div>
@@ -110,7 +111,7 @@ function renderCase(p){
  <h3>${tr('What I did','Kontribusi saya')}</h3><p>${t(p.work)}</p>
  <h3>${tr('Outcome','Hasil')}</h3><p>${t(p.result)}</p>
  <div id="chart"></div>
- <div class="tags">${p.tools.map(x=>`<span>${x}</span>`).join('')}</div>
+ <div class="tags">${p.tools.map(x=>`<span>${t(x)}</span>`).join('')}</div>
  <div class="resources">${p.links.map(([type,url],i)=>`<a class="btn ${i?'outline':'dark'}" href="${url}" target="_blank" rel="noopener">${type==='code'||type==='team'?icon('github'):''}${t(resourceNames[type])}</a>`).join('')}</div>
  <button class="next" data-case="${next.id}"><span>${tr('Next project','Proyek berikutnya')}</span><strong>${t(next.name)}</strong></button>`;
  const restore=history.state?.reading;

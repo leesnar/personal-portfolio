@@ -1,5 +1,5 @@
 'use strict';
-// Values are tied to the evaluations linked in the three case studies.
+// Values are tied to the evaluations documented in the case studies.
 function renderChart(p,selected=0){
  const views={
   groundedrag:[
@@ -11,9 +11,9 @@ function renderChart(p,selected=0){
     note:tr('The judge assessed whether the retrieved passages support the answer. This score measures consistency with the sources.','Penilai mengukur seberapa jauh jawaban didukung kutipan yang ditemukan. Skor ini menunjukkan kesesuaian dengan sumber.')}
   ],
   vinix7:[
-   {tab:tr('Dataset','Data'),title:tr('47,736 simulated connections','47.736 simulasi koneksi'),max:47736,
-    rows:[[tr('Labeled','Berlabel'),25192],[tr('Unlabeled','Tanpa label'),22544]],
-    note:tr('Only labeled records entered the scoring dashboard.','Hanya data berlabel yang masuk ke dasbor penilaian.')},
+   {tab:tr('Risk levels','Tingkat risiko'),title:tr('Connections by review priority','Koneksi menurut prioritas pemeriksaan'),max:16509,
+    rows:[['P1',210],['P2',2178],['P3',6295],['P4',16509]],
+    note:tr('P1 is the highest priority. Each connection belongs to one group.','P1 adalah prioritas tertinggi. Setiap koneksi masuk ke satu kelompok.')},
    {tab:tr('Review queue','Prioritas'),title:tr('Share of 25,192 scored records','Porsi dari 25.192 data yang dinilai'),max:25192,
     rows:[[tr('Anomaly label','Label anomali'),11743],[tr('Isolation Forest flags','Ditandai model'),2520],[tr('Top priority (P1)','Prioritas P1'),210]],
     note:tr('These measures overlap. P1 refers to risk scores of 75 or higher on a 100-point scale.','Ketiga ukuran bisa beririsan. P1 berarti skor risiko setidaknya 75 dari 100.')}
